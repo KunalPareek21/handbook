@@ -1,0 +1,215 @@
+/*
+ * Handbook Theme — Print Styles
+ *
+ * Optimized for printing documentation pages cleanly.
+ *
+ * @package Handbook
+ * @since   1.0.0
+ */
+
+@media print {
+
+	/* Reset page */
+	*,
+	*::before,
+	*::after {
+		background: #fff !important;
+		color: #000 !important;
+		box-shadow: none !important;
+		text-shadow: none !important;
+	}
+
+	/* Page setup */
+	@page {
+		margin: 1.5cm 2cm;
+		size: A4;
+	}
+
+	/* Hide UI chrome */
+	.site-header,
+	.handbook-sidebar,
+	.toc-container,
+	.handbook-breadcrumb,
+	.page-meta-actions,
+	.search-overlay,
+	.search-trigger,
+	.mobile-menu-toggle,
+	.site-footer,
+	.skip-link,
+	.submenu-toggle,
+	nav,
+	.btn-print,
+	.wp-block-navigation,
+	#wpadminbar {
+		display: none !important;
+	}
+
+	/* Layout reset */
+	.handbook-layout {
+		display: block !important;
+		grid-template-columns: none !important;
+	}
+
+	.handbook-main {
+		width: 100% !important;
+	}
+
+	.entry-content-wrapper {
+		display: block !important;
+		padding: 0 !important;
+	}
+
+	/* Body text */
+	body {
+		font-family: Georgia, 'Times New Roman', Times, serif;
+		font-size: 11pt;
+		line-height: 1.6;
+		color: #000;
+	}
+
+	/* Headings */
+	h1, h2, h3, h4, h5, h6 {
+		font-family: 'Helvetica Neue', Arial, sans-serif;
+		page-break-after: avoid;
+		page-break-inside: avoid;
+		color: #000;
+	}
+
+	h1 { font-size: 22pt; margin-top: 0; }
+	h2 { font-size: 16pt; margin-top: 24pt; }
+	h3 { font-size: 13pt; margin-top: 18pt; }
+	h4 { font-size: 11pt; margin-top: 14pt; }
+
+	/* Page title */
+	.entry-title {
+		font-size: 24pt;
+		font-weight: 700;
+		margin-bottom: 12pt;
+	}
+
+	/* Links */
+	a {
+		color: #000;
+		text-decoration: underline;
+	}
+
+	/* Show full URLs after links */
+	.entry-content a[href]::after {
+		content: " (" attr(href) ")";
+		font-size: 8pt;
+		color: #666;
+		font-style: italic;
+	}
+
+	/* Don't show URL for hash links */
+	.entry-content a[href^="#"]::after {
+		content: "";
+	}
+
+	/* Don't show URL for non-doc links */
+	.entry-content a[href^="javascript:"]::after {
+		content: "";
+	}
+
+	/* Code */
+	pre,
+	code {
+		font-family: 'Courier New', Courier, monospace;
+		font-size: 9pt;
+		border: 1px solid #ccc;
+		background-color: #f5f5f5 !important;
+	}
+
+	pre {
+		padding: 8pt;
+		page-break-inside: avoid;
+		white-space: pre-wrap;
+		word-wrap: break-word;
+	}
+
+	:not(pre) > code {
+		border: 1px solid #ccc;
+		padding: 1pt 3pt;
+		background-color: #f5f5f5 !important;
+	}
+
+	/* Tables */
+	table {
+		border-collapse: collapse;
+		width: 100%;
+		page-break-inside: auto;
+	}
+
+	th, td {
+		border: 1px solid #ccc;
+		padding: 4pt 6pt;
+		font-size: 9pt;
+	}
+
+	th {
+		background-color: #f0f0f0 !important;
+		font-weight: bold;
+	}
+
+	tr {
+		page-break-inside: avoid;
+	}
+
+	thead {
+		display: table-header-group;
+	}
+
+	/* Blockquote */
+	blockquote {
+		border-left: 3pt solid #999;
+		padding-left: 12pt;
+		margin: 12pt 0;
+		font-style: italic;
+		color: #444 !important;
+	}
+
+	/* Images */
+	img {
+		max-width: 100% !important;
+		page-break-inside: avoid;
+	}
+
+	/* Callouts */
+	.callout,
+	.wp-block-group.is-callout {
+		border: 1px solid #ccc !important;
+		border-left: 3pt solid #999 !important;
+		padding: 8pt;
+		margin: 12pt 0;
+		page-break-inside: avoid;
+	}
+
+	/* Entry meta */
+	.entry-meta {
+		font-size: 9pt;
+		color: #555 !important;
+		border-top: 1pt solid #ccc;
+		padding-top: 8pt;
+		margin-top: 8pt;
+	}
+
+	/* Avoid breaking sections */
+	section,
+	article {
+		page-break-inside: avoid;
+	}
+
+	/* Page breaks */
+	.page-break-before {
+		page-break-before: always;
+	}
+
+	.page-break-after {
+		page-break-after: always;
+	}
+
+	/* Remove decorative elements */
+	.heading-anchor {
+		display: none;
+	}
+}

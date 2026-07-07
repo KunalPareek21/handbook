@@ -1,0 +1,70 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:template-part {"slug":"search-overlay","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","id":"primary-content","className":"site-content","layout":{"type":"default"}} -->
+<main class="wp-block-group site-content" id="primary-content">
+
+	<!-- wp:group {"className":"handbook-index-hero","layout":{"type":"constrained","contentSize":"640px"}} -->
+	<div class="wp-block-group handbook-index-hero">
+
+		<!-- wp:paragraph {"className":"handbook-index-hero-eyebrow","style":{"color":{"text":"var(--wp--preset--color--accent-primary)"},"typography":{"fontSize":"0.75rem","fontWeight":"700","letterSpacing":"0.1em","textTransform":"uppercase"}}} -->
+		<p class="handbook-index-hero-eyebrow">Team Handbook</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:site-title {"level":1,"className":"handbook-index-hero-title","style":{"typography":{"fontSize":"clamp(2rem, 5vw, 3rem)","fontWeight":"700","lineHeight":"1.15","letterSpacing":"-0.025em"}}} /-->
+
+		<!-- wp:site-tagline {"className":"handbook-index-hero-description","style":{"typography":{"fontSize":"1.0625rem","lineHeight":"1.7"},"color":{"text":"var(--wp--preset--color--text-secondary)"}}} /-->
+
+		<!-- wp:search {"label":"Search documentation","showLabel":false,"placeholder":"Search documentation...","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"spacing":{"margin":{"top":"1.5rem"}}}} /-->
+
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"handbook-quick-links-section","style":{"spacing":{"padding":{"top":"2.5rem","bottom":"2.5rem","right":"1.5rem","left":"1.5rem"}}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--content-size, 760px)"}} -->
+	<div class="wp-block-group handbook-quick-links-section">
+
+		<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"0.75rem","fontWeight":"700","letterSpacing":"0.08em","textTransform":"uppercase"},"color":{"text":"var(--wp--preset--color--text-muted)"},"spacing":{"margin":{"bottom":"1rem"}}}} -->
+		<h2 style="color:var(--wp--preset--color--text-muted);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:1rem;">Quick Access</h2>
+		<!-- /wp:heading -->
+
+		<!-- wp:pattern {"slug":"handbook/documentation-grid"} /-->
+
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"handbook-latest-section","style":{"border":{"top":{"color":"var(--wp--preset--color--border)","width":"1px","style":"solid"}},"spacing":{"padding":{"top":"3rem","bottom":"3rem","right":"1.5rem","left":"1.5rem"}}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--content-size, 760px)"}} -->
+	<div class="wp-block-group handbook-latest-section">
+
+		<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.25rem","fontWeight":"700"},"spacing":{"margin":{"bottom":"1.5rem"}}}} -->
+		<h2 style="font-size:1.25rem;font-weight:700;margin-bottom:1.5rem;">Recent Updates</h2>
+		<!-- /wp:heading -->
+
+		<!-- wp:query {"queryId":1,"query":{"perPage":6,"pages":0,"offset":0,"postType":"page","order":"desc","orderBy":"modified","author":"","search":"","exclude":[],"sticky":"","inherit":false},"className":"handbook-query-grid"} -->
+		<div class="wp-block-query handbook-query-grid">
+
+			<!-- wp:post-template {"style":{"spacing":{"blockGap":"1rem"}},"layout":{"type":"grid","columnCount":2}} -->
+				<!-- wp:group {"className":"doc-card","layout":{"type":"default"},"style":{"spacing":{"padding":{"top":"1.25rem","bottom":"1.25rem","right":"1.25rem","left":"1.25rem"}},"border":{"width":"1px","style":"solid","color":"var(--wp--preset--color--border)","radius":"0.5rem"}}} -->
+				<div class="wp-block-group doc-card">
+					<!-- wp:post-title {"level":4,"isLink":true,"style":{"typography":{"fontSize":"0.9375rem","fontWeight":"600"},"spacing":{"margin":{"bottom":"0.5rem"}}}} /-->
+					<!-- wp:post-excerpt {"moreText":"","showMoreOnNewLine":false,"excerptLength":20,"style":{"typography":{"fontSize":"0.8125rem"},"color":{"text":"var(--wp--preset--color--text-secondary)"}}} /-->
+					<!-- wp:post-modified-date {"format":"M j, Y","style":{"typography":{"fontSize":"0.75rem"},"color":{"text":"var(--wp--preset--color--text-muted)"},"spacing":{"margin":{"top":"0.75rem"}}}} /-->
+				</div>
+				<!-- /wp:group -->
+			<!-- /wp:post-template -->
+
+			<!-- wp:query-no-results -->
+			<!-- wp:paragraph {"style":{"color":{"text":"var(--wp--preset--color--text-secondary)"}}} -->
+			<p style="color:var(--wp--preset--color--text-secondary);">No pages found. Start building your handbook!</p>
+			<!-- /wp:paragraph -->
+			<!-- /wp:query-no-results -->
+
+		</div>
+		<!-- /wp:query -->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

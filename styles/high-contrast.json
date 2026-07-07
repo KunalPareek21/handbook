@@ -1,0 +1,69 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "High Contrast",
+	"slug": "high-contrast",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "background",      "color": "#FFFFFF", "name": "Background" },
+				{ "slug": "surface",         "color": "#F0F0F0", "name": "Surface" },
+				{ "slug": "border",          "color": "#767676", "name": "Border" },
+				{ "slug": "text-primary",    "color": "#000000", "name": "Text Primary" },
+				{ "slug": "text-secondary",  "color": "#1F1F1F", "name": "Text Secondary" },
+				{ "slug": "text-muted",      "color": "#595959", "name": "Text Muted" },
+				{ "slug": "accent-primary",  "color": "#0040C8", "name": "Accent Primary" },
+				{ "slug": "accent-hover",    "color": "#002FA3", "name": "Accent Hover" },
+				{ "slug": "code-background", "color": "#F0F0F0", "name": "Code Background" }
+			]
+		},
+		"typography": {
+			"fontSizes": [
+				{ "slug": "base", "size": "1rem",    "name": "Base",   "fluid": false },
+				{ "slug": "md",   "size": "1.125rem","name": "Medium", "fluid": false },
+				{ "slug": "lg",   "size": "1.25rem", "name": "Large",  "fluid": false }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "#FFFFFF",
+			"text": "#000000"
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "#0040C8" },
+				"typography": { "textDecoration": "underline" },
+				":hover": {
+					"color": { "text": "#002FA3" }
+				},
+				":focus": {
+					"outline": {
+						"color": "#0040C8",
+						"style": "solid",
+						"width": "3px",
+						"offset": "2px"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/code": {
+				"color": {
+					"background": "#F0F0F0",
+					"text": "#000000"
+				},
+				"border": {
+					"color": "#767676",
+					"width": "2px"
+				}
+			},
+			"core/table": {
+				"border": {
+					"color": "#767676",
+					"width": "2px"
+				}
+			}
+		}
+	}
+}

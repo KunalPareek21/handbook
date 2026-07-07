@@ -1,0 +1,62 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:template-part {"slug":"search-overlay","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","id":"primary-content","className":"site-content","layout":{"type":"default"}} -->
+<main class="wp-block-group site-content" id="primary-content">
+
+	<!-- wp:group {"className":"handbook-layout","layout":{"type":"default"}} -->
+	<div class="wp-block-group handbook-layout">
+
+		<!-- wp:template-part {"slug":"sidebar-docs","tagName":"aside"} /-->
+
+		<!-- wp:group {"className":"handbook-main","layout":{"type":"default"}} -->
+		<div class="wp-block-group handbook-main">
+
+			<!-- wp:group {"style":{"spacing":{"padding":{"top":"2rem","right":"2.5rem","bottom":"4rem","left":"2.5rem"}}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--content-size, 760px)"}} -->
+			<div class="wp-block-group">
+
+				<!-- wp:template-part {"slug":"breadcrumb"} /-->
+
+				<!-- wp:group {"className":"onboarding-progress","style":{"color":{"background":"var(--wp--preset--color--info-bg)"},"border":{"width":"1px","style":"solid","color":"#BFDBFE","radius":"0.5rem"},"spacing":{"padding":{"top":"1rem","bottom":"1rem","right":"1.25rem","left":"1.25rem"},"margin":{"bottom":"2rem"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center","justifyContent":"space-between"}} -->
+				<div class="wp-block-group onboarding-progress">
+					<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.875rem","fontWeight":"500"},"color":{"text":"#1E40AF"}}} -->
+					<p style="font-size:0.875rem;font-weight:500;color:#1E40AF;">🎉 Welcome to the team! This guide will help you get started.</p>
+					<!-- /wp:paragraph -->
+					<!-- wp:post-modified-date {"format":"M j, Y","style":{"typography":{"fontSize":"0.75rem"},"color":{"text":"#3B82F6"}}} /-->
+				</div>
+				<!-- /wp:group -->
+
+				<!-- wp:group {"tagName":"article","className":"entry"} -->
+				<article class="wp-block-group entry">
+
+					<!-- wp:group {"tagName":"header","className":"entry-header","style":{"spacing":{"margin":{"bottom":"2rem"},"padding":{"bottom":"2rem"}},"border":{"bottom":{"color":"var(--wp--preset--color--border)","width":"1px","style":"solid"}}}} -->
+					<header class="wp-block-group entry-header">
+						<!-- wp:post-title {"level":1,"className":"entry-title"} /-->
+					</header>
+					<!-- /wp:group -->
+
+					<!-- wp:post-content {"layout":{"type":"constrained","contentSize":"var(--wp--style--global--content-size, 760px)"}} /-->
+
+				</article>
+				<!-- /wp:group -->
+
+				<!-- wp:group {"className":"post-navigation","style":{"spacing":{"margin":{"top":"3rem"},"padding":{"top":"2rem"}},"border":{"top":{"color":"var(--wp--preset--color--border)","width":"1px","style":"solid"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+				<div class="wp-block-group post-navigation">
+					<!-- wp:post-navigation-link {"type":"previous","label":"← Previous step","showTitle":true,"linkLabel":true} /-->
+					<!-- wp:post-navigation-link {"type":"next","label":"Next step →","showTitle":true,"linkLabel":true} /-->
+				</div>
+				<!-- /wp:group -->
+
+			</div>
+			<!-- /wp:group -->
+
+		</div>
+		<!-- /wp:group -->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

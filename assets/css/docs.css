@@ -1,0 +1,583 @@
+/*
+ * Handbook Theme — Documentation-Specific Styles
+ *
+ * Supplemental styles for documentation patterns, FAQ, glossary, onboarding.
+ *
+ * @package Handbook
+ * @since   1.0.0
+ */
+
+/* =============================================================================
+   Values Grid
+   ============================================================================= */
+
+.handbook-values-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 1.25rem;
+	margin: 2rem 0;
+}
+
+.value-card {
+	padding: 1.5rem;
+	background-color: var(--hb-color-surface, #F7F7F7);
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.5rem;
+	transition: border-color 150ms ease;
+}
+
+.value-card:hover {
+	border-color: var(--hb-color-accent, #2563EB);
+}
+
+.value-card-icon {
+	font-size: 1.5rem;
+	margin-bottom: 0.875rem;
+	display: block;
+	line-height: 1;
+}
+
+.value-card-title {
+	font-size: 1rem;
+	font-weight: 700;
+	color: var(--hb-color-text, #111827);
+	margin-bottom: 0.5rem;
+}
+
+.value-card-description {
+	font-size: 0.875rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	line-height: 1.6;
+}
+
+/* =============================================================================
+   Process Steps
+   ============================================================================= */
+
+.handbook-process-steps {
+	counter-reset: process-step;
+	list-style: none;
+	margin: 2rem 0;
+	padding: 0;
+}
+
+.process-step {
+	display: flex;
+	gap: 1.25rem;
+	margin-bottom: 1.5rem;
+	counter-increment: process-step;
+	position: relative;
+}
+
+.process-step:not(:last-child)::before {
+	content: "";
+	position: absolute;
+	left: 1.0625rem;
+	top: 2.5rem;
+	bottom: -1.5rem;
+	width: 1px;
+	background-color: var(--hb-color-border, #E5E7EB);
+}
+
+.process-step-number {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 2.125rem;
+	height: 2.125rem;
+	background-color: var(--hb-color-accent, #2563EB);
+	color: #fff;
+	font-size: 0.875rem;
+	font-weight: 700;
+	border-radius: 50%;
+}
+
+.process-step-number::before {
+	content: counter(process-step);
+}
+
+.process-step-content {
+	padding-top: 0.25rem;
+}
+
+.process-step-title {
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--hb-color-text, #111827);
+	margin-bottom: 0.375rem;
+}
+
+.process-step-description {
+	font-size: 0.9375rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	line-height: 1.65;
+}
+
+/* =============================================================================
+   Onboarding Checklist
+   ============================================================================= */
+
+.handbook-checklist {
+	list-style: none;
+	margin: 1.5rem 0;
+	padding: 0;
+}
+
+.checklist-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.875rem;
+	padding: 0.875rem 1rem;
+	margin-bottom: 0.5rem;
+	background-color: var(--hb-color-surface, #F7F7F7);
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.5rem;
+	font-size: 0.9375rem;
+}
+
+.checklist-item input[type="checkbox"] {
+	flex-shrink: 0;
+	width: 1.125rem;
+	height: 1.125rem;
+	margin-top: 0.125rem;
+	accent-color: var(--hb-color-accent, #2563EB);
+	cursor: pointer;
+}
+
+.checklist-item label {
+	color: var(--hb-color-text, #111827);
+	line-height: 1.5;
+	cursor: pointer;
+}
+
+.checklist-item.is-completed label {
+	text-decoration: line-through;
+	color: var(--hb-color-text-muted, #9CA3AF);
+}
+
+/* =============================================================================
+   Policy Document Styles
+   ============================================================================= */
+
+.policy-header-block {
+	padding: 2rem;
+	background-color: var(--hb-color-surface, #F7F7F7);
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.5rem;
+	margin-bottom: 2.5rem;
+}
+
+.policy-effective-date {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.375rem 0.875rem;
+	background-color: #EFF6FF;
+	color: #1E40AF;
+	border: 1px solid #BFDBFE;
+	border-radius: 9999px;
+	font-size: 0.8125rem;
+	font-weight: 600;
+	margin-bottom: 1rem;
+}
+
+.policy-revision-table {
+	font-size: 0.875rem;
+}
+
+.policy-revision-table th {
+	background-color: var(--hb-color-surface, #F7F7F7);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--hb-color-text-muted, #9CA3AF);
+}
+
+/* =============================================================================
+   FAQ / Details Block
+   ============================================================================= */
+
+.handbook-faq {
+	margin: 2rem 0;
+}
+
+.faq-item {
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.5rem;
+	margin-bottom: 0.5rem;
+	overflow: hidden;
+	transition: border-color 150ms ease;
+}
+
+.faq-item:hover {
+	border-color: #A0AEC0;
+}
+
+.faq-item summary,
+.faq-item > details > summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 1rem 1.25rem;
+	font-size: 0.9375rem;
+	font-weight: 600;
+	color: var(--hb-color-text, #111827);
+	cursor: pointer;
+	list-style: none;
+	user-select: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+	display: none;
+}
+
+.faq-item summary::after {
+	content: "";
+	flex-shrink: 0;
+	width: 1rem;
+	height: 1rem;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: contain;
+	transition: transform 200ms ease;
+}
+
+.faq-item details[open] summary::after {
+	transform: rotate(180deg);
+}
+
+.faq-answer {
+	padding: 0 1.25rem 1.25rem;
+	font-size: 0.9375rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	line-height: 1.7;
+}
+
+/* =============================================================================
+   Team / Directory
+   ============================================================================= */
+
+.team-directory-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 1.25rem;
+	margin: 2rem 0;
+}
+
+.team-member-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 1.5rem;
+	background-color: var(--hb-color-surface, #F7F7F7);
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.5rem;
+	transition: border-color 150ms ease;
+}
+
+.team-member-card:hover {
+	border-color: var(--hb-color-accent, #2563EB);
+}
+
+.team-member-avatar {
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	object-fit: cover;
+	margin-bottom: 1rem;
+	background-color: var(--hb-color-border, #E5E7EB);
+}
+
+.team-member-name {
+	font-size: 0.9375rem;
+	font-weight: 600;
+	color: var(--hb-color-text, #111827);
+	margin-bottom: 0.25rem;
+}
+
+.team-member-role {
+	font-size: 0.8125rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	margin-bottom: 0.5rem;
+}
+
+.team-member-timezone {
+	font-size: 0.75rem;
+	color: var(--hb-color-text-muted, #9CA3AF);
+}
+
+/* =============================================================================
+   Async Communication Guidelines
+   ============================================================================= */
+
+.async-principle-list {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	margin: 2rem 0;
+}
+
+.async-principle-item {
+	display: flex;
+	gap: 1.25rem;
+	padding: 1.25rem;
+	background-color: var(--hb-color-surface, #F7F7F7);
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.5rem;
+}
+
+.async-principle-icon {
+	flex-shrink: 0;
+	font-size: 1.375rem;
+	line-height: 1;
+	margin-top: 0.125rem;
+}
+
+.async-principle-content {}
+
+.async-principle-title {
+	font-size: 0.9375rem;
+	font-weight: 600;
+	color: var(--hb-color-text, #111827);
+	margin-bottom: 0.375rem;
+}
+
+.async-principle-text {
+	font-size: 0.875rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	line-height: 1.65;
+}
+
+/* =============================================================================
+   Documentation Card Grid
+   ============================================================================= */
+
+.doc-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 1.25rem;
+	margin: 2rem 0;
+}
+
+.doc-card {
+	display: flex;
+	flex-direction: column;
+	padding: 1.5rem;
+	background-color: var(--hb-color-bg, #FFFFFF);
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.5rem;
+	text-decoration: none;
+	color: inherit;
+	transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.doc-card:hover {
+	border-color: var(--hb-color-accent, #2563EB);
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.doc-card-category {
+	display: inline-block;
+	font-size: 0.6875rem;
+	font-weight: 700;
+	letter-spacing: 0.07em;
+	text-transform: uppercase;
+	color: var(--hb-color-accent, #2563EB);
+	margin-bottom: 0.625rem;
+}
+
+.doc-card-title {
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--hb-color-text, #111827);
+	line-height: 1.35;
+	margin-bottom: 0.5rem;
+}
+
+.doc-card-description {
+	font-size: 0.875rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	line-height: 1.6;
+	flex: 1;
+}
+
+.doc-card-meta {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	margin-top: 1.25rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--hb-color-border, #E5E7EB);
+	font-size: 0.75rem;
+	color: var(--hb-color-text-muted, #9CA3AF);
+}
+
+/* =============================================================================
+   Related Pages section
+   ============================================================================= */
+
+.related-pages {
+	margin-top: 3rem;
+	padding-top: 2rem;
+	border-top: 1px solid var(--hb-color-border, #E5E7EB);
+}
+
+.related-pages-title {
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--hb-color-text-muted, #9CA3AF);
+	margin-bottom: 1rem;
+}
+
+.related-pages-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 0.75rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.related-pages-list a {
+	display: block;
+	padding: 0.875rem 1rem;
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: var(--hb-color-accent, #2563EB);
+	background-color: var(--hb-color-surface, #F7F7F7);
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	border-radius: 0.375rem;
+	text-decoration: none;
+	transition: background-color 150ms ease;
+}
+
+.related-pages-list a:hover {
+	background-color: #EFF6FF;
+}
+
+/* =============================================================================
+   Handbook Hero (index page)
+   ============================================================================= */
+
+.handbook-index-hero {
+	max-width: 680px;
+	margin: 0 auto;
+	text-align: center;
+	padding: 4rem 1.5rem 3rem;
+}
+
+.handbook-index-hero-eyebrow {
+	display: inline-block;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--hb-color-accent, #2563EB);
+	margin-bottom: 1rem;
+}
+
+.handbook-index-hero-title {
+	font-size: clamp(2rem, 5vw, 3rem);
+	font-weight: 700;
+	line-height: 1.15;
+	letter-spacing: -0.025em;
+	color: var(--hb-color-text, #111827);
+	margin-bottom: 1.25rem;
+}
+
+.handbook-index-hero-description {
+	font-size: 1.0625rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	line-height: 1.7;
+}
+
+/* =============================================================================
+   Contributor Guide
+   ============================================================================= */
+
+.contribution-workflow {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+	margin: 2rem 0;
+}
+
+.contribution-step {
+	display: flex;
+	gap: 1.25rem;
+	padding: 1.25rem;
+	border: 1px solid var(--hb-color-border, #E5E7EB);
+	margin-bottom: -1px;
+	background-color: var(--hb-color-bg, #FFFFFF);
+}
+
+.contribution-step:first-child {
+	border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.contribution-step:last-child {
+	border-radius: 0 0 0.5rem 0.5rem;
+}
+
+.contribution-step-badge {
+	flex-shrink: 0;
+	width: 2rem;
+	height: 2rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #EFF6FF;
+	color: var(--hb-color-accent, #2563EB);
+	border-radius: 50%;
+	font-size: 0.75rem;
+	font-weight: 700;
+}
+
+.contribution-step-content {}
+
+.contribution-step-title {
+	font-size: 0.9375rem;
+	font-weight: 600;
+	color: var(--hb-color-text, #111827);
+	margin-bottom: 0.375rem;
+}
+
+.contribution-step-description {
+	font-size: 0.875rem;
+	color: var(--hb-color-text-secondary, #4B5563);
+	line-height: 1.65;
+}
+
+/* =============================================================================
+   Responsive adjustments for docs layout
+   ============================================================================= */
+
+@media (max-width: 760px) {
+	.handbook-values-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.doc-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.team-directory-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.related-pages-list {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 480px) {
+	.team-directory-grid {
+		grid-template-columns: 1fr;
+	}
+}

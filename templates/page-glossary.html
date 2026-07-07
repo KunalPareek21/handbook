@@ -1,0 +1,29 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:template-part {"slug":"search-overlay","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","id":"primary-content","className":"site-content","layout":{"type":"default"}} -->
+<main class="wp-block-group site-content" id="primary-content">
+
+	<!-- wp:group {"style":{"spacing":{"padding":{"right":"1.5rem","left":"1.5rem","top":"2.5rem","bottom":"4rem"}}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--content-size, 760px)"}} -->
+	<div class="wp-block-group">
+
+		<!-- wp:template-part {"slug":"breadcrumb"} /-->
+
+		<!-- wp:group {"tagName":"header","className":"entry-header","style":{"spacing":{"margin":{"bottom":"2rem"},"padding":{"bottom":"2rem"}},"border":{"bottom":{"color":"var(--wp--preset--color--border)","width":"1px","style":"solid"}}}} -->
+		<header class="wp-block-group entry-header">
+			<!-- wp:post-title {"level":1,"className":"entry-title"} /-->
+			<!-- wp:paragraph {"style":{"color":{"text":"var(--wp--preset--color--text-secondary)"},"typography":{"fontSize":"1rem"}}} -->
+			<p style="color:var(--wp--preset--color--text-secondary);">A reference of terms and definitions used throughout this handbook.</p>
+			<!-- /wp:paragraph -->
+		</header>
+		<!-- /wp:group -->
+
+		<!-- wp:pattern {"slug":"handbook/glossary-layout"} /-->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

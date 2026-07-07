@@ -1,0 +1,43 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:template-part {"slug":"search-overlay","tagName":"div"} /-->
+
+<!-- wp:group {"tagName":"main","id":"primary-content","className":"site-content","layout":{"type":"default"}} -->
+<main class="wp-block-group site-content" id="primary-content">
+
+	<!-- wp:group {"className":"error-404-wrapper","style":{"spacing":{"padding":{"top":"5rem","bottom":"5rem","right":"1.5rem","left":"1.5rem"}}},"layout":{"type":"constrained","contentSize":"560px"}} -->
+	<div class="wp-block-group error-404-wrapper">
+
+		<!-- wp:paragraph {"className":"error-404-code","style":{"typography":{"fontSize":"6rem","fontWeight":"800","lineHeight":"1","letterSpacing":"-0.05em"},"color":{"text":"var(--wp--preset--color--border)"},"spacing":{"margin":{"bottom":"1rem"}}}} -->
+		<p class="error-404-code" style="font-size:6rem;font-weight:800;line-height:1;letter-spacing:-0.05em;color:var(--wp--preset--color--border);margin-bottom:1rem;">404</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:heading {"level":1,"className":"error-404-title","style":{"typography":{"fontSize":"1.5rem","fontWeight":"700"},"spacing":{"margin":{"bottom":"0.75rem"}}}} -->
+		<h1 class="error-404-title" style="font-size:1.5rem;font-weight:700;margin-bottom:0.75rem;">Page not found</h1>
+		<!-- /wp:heading -->
+
+		<!-- wp:paragraph {"className":"error-404-description","style":{"color":{"text":"var(--wp--preset--color--text-secondary)"},"typography":{"fontSize":"1rem","lineHeight":"1.65"},"spacing":{"margin":{"bottom":"2rem"}}}} -->
+		<p class="error-404-description" style="color:var(--wp--preset--color--text-secondary);font-size:1rem;line-height:1.65;margin-bottom:2rem;">The documentation page you're looking for doesn't exist or may have been moved. Try searching or browsing the handbook below.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:search {"label":"Search documentation","showLabel":false,"placeholder":"Search documentation...","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"spacing":{"margin":{"bottom":"2.5rem"}}}} /-->
+
+		<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"0.75rem","fontWeight":"700","letterSpacing":"0.08em","textTransform":"uppercase"},"color":{"text":"var(--wp--preset--color--text-muted)"},"spacing":{"margin":{"bottom":"1rem"}}}} -->
+		<h2 style="font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--wp--preset--color--text-muted);margin-bottom:1rem;">Helpful sections</h2>
+		<!-- /wp:heading -->
+
+		<!-- wp:group {"layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"0.375rem"}}} -->
+		<div class="wp-block-group">
+			<!-- wp:navigation-link {"label":"Onboarding Guide","url":"/onboarding","style":{"typography":{"fontSize":"0.9375rem"},"color":{"text":"var(--wp--preset--color--accent-primary)"}}} /-->
+			<!-- wp:navigation-link {"label":"Company Values","url":"/values","style":{"typography":{"fontSize":"0.9375rem"},"color":{"text":"var(--wp--preset--color--accent-primary)"}}} /-->
+			<!-- wp:navigation-link {"label":"Team Policies","url":"/policies","style":{"typography":{"fontSize":"0.9375rem"},"color":{"text":"var(--wp--preset--color--accent-primary)"}}} /-->
+			<!-- wp:navigation-link {"label":"Back to Handbook Home","url":"/","style":{"typography":{"fontSize":"0.9375rem"},"color":{"text":"var(--wp--preset--color--accent-primary)"}}} /-->
+		</div>
+		<!-- /wp:group -->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
